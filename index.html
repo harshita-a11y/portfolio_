@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harshita's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="#home">Harshita</a>
+      </div>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-toggle" id="nav-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="header" id="home">
+    <div class="container intro">
+      <div class="profile-section">
+        <img src="../images/formal photo.jpg" alt="My Photo" class="profile-pic" />
+        <div class="profile-info">
+          <h1>Hello, I'm <span class="typing-text">Harshita</span></h1>
+          <p class="subtitle">Aspiring Web Developer | BTech Student</p>
+          <div class="typing-container">
+            <span id="typing-text"></span>
+            <span class="cursor">|</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about container fade-in" id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>I'm passionate about coding and creativity. I love building websites that are visually appealing and easy to
+          use. I'm currently learning full-stack development with HTML, CSS, JavaScript, Python, and MySQL.</p>
+
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills container fade-in" id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-container">
+      <div class="skill-category">
+        <h3>Frontend</h3>
+        <div class="skill-list">
+          <div class="skill-item" data-skill="HTML">
+            <i class='bx bxl-html5'></i>
+            <span>HTML</span>
+            <div class="skill-level" data-level="90"></div>
+          </div>
+          <div class="skill-item" data-skill="CSS">
+            <i class='bx bxl-css3'></i>
+            <span>CSS</span>
+            <div class="skill-level" data-level="85"></div>
+          </div>
+          <div class="skill-item" data-skill="JavaScript">
+            <i class='bx bxl-javascript'></i>
+            <span>JavaScript</span>
+            <div class="skill-level" data-level="80"></div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3>Backend</h3>
+        <div class="skill-list">
+          <div class="skill-item" data-skill="Python">
+            <i class='bx bxl-python'></i>
+            <span>Python</span>
+            <div class="skill-level" data-level="75"></div>
+          </div>
+          <div class="skill-item" data-skill="MySQL">
+            <i class='bx bxl-mysql'></i>
+            <span>MySQL</span>
+            <div class="skill-level" data-level="70"></div>
+          </div>
+          <div class="skill-item" data-skill="MongoDB">
+            <i class='bx bxl-mongodb'></i>
+            <span>MongoDB</span>
+            <div class="skill-level" data-level="65"></div>
+          </div>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3>Other</h3>
+        <div class="skill-list">
+          <div class="skill-item" data-skill="C++">
+            <i class='bx bxl-c-plus-plus'></i>
+            <span>C++</span>
+            <div class="skill-level" data-level="70"></div>
+          </div>
+          <div class="skill-item" data-skill="Problem Solving">
+            <i class='bx bx-brain'></i>
+            <span>Problem Solving</span>
+            <div class="skill-level" data-level="85"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects container fade-in" id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="project-grid">
+      <div class="project-card" data-aos="fade-up">
+        <div class="project-image">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link"><i class='bx bx-link-external'></i></a>
+              <a href="#" class="project-link"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>Furniture Store</h3>
+          <p>This project is a dynamic and responsive Furniture Store Website built using HTML, CSS, JavaScript, and a
+            MySQL database. The website allows users to browse, search, and purchase furniture items such as sofas,
+            beds, tables, and chairs.</p>
+          <div class="project-tech">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">MySQL</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-image">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link"><i class='bx bx-link-external'></i></a>
+              <a href="#" class="project-link"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>Water Drinking Goal Tracker</h3>
+          <p>The Water Drinking Goal Tracker is a web or mobile-based application designed to help users track and
+            manage their daily water intake. The project promotes a healthy lifestyle by encouraging users to stay
+            hydrated and achieve their personal water consumption goals.</p>
+          <div class="project-tech">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-image">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link"><i class='bx bx-link-external'></i></a>
+              <a href="#" class="project-link"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3>Foodie Hamburger</h3>
+          <p>The Foodie Hamburger Project is an engaging and responsive food ordering website focused on delicious
+            hamburgers and fast food items. The goal is to provide users with an easy and interactive platform to
+            explore, customize, and order burgers online.</p>
+          <div class="project-tech">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section class="resume container fade-in">
+    <h2 class="section-title">Resume</h2>
+    <div class="resume-content">
+      <p>Download my detailed resume to learn more about my experience and qualifications.</p>
+      <a href="#" download class="btn btn-primary">
+        <i class='bx bx-download'></i>
+        Download My Resume
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-form container fade-in" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class='bx bx-envelope'></i>
+          <div>
+            <h3>Email</h3>
+            <p><a href="mailto:pal12345hp@gmail.com">pal12345hp@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class='bx bx-phone'></i>
+          <div>
+            <h3>Phone</h3>
+            <p><a href="tel:7068128941">7068128941</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class='bx bx-map'></i>
+          <div>
+
+            <i class='bx bxl-linkedin'></i>
+            <div>
+              <h3>LinkedIn</h3>
+              <p><a href="https://www.linkedin.com/in/harshita-pal-730578296" target="_blank">My Profile</a></p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form-element" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <span class="error-message" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+            <span class="error-message" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <span class="error-message" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loading" style="display: none;">
+              <i class='bx bx-loader-alt bx-spin'></i>
+              Sending...
+            </span>
+          </button>
+        </form>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Harshita </h3>
+        <p>Aspiring Web Developer passionate about creating beautiful and functional websites.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Connect</h3>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class='bx bxl-linkedin'></i></a>
+          <a href="#" class="social-link"><i class='bx bxl-github'></i></a>
+
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Harshita | All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop">
+    <i class='bx bx-chevron-up'></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
